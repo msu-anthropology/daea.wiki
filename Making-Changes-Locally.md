@@ -1,4 +1,4 @@
-To make changes to your cloned repo before sending them to the original online, install a text editing program. As mentioned in class, I recommend either [Notepad++](https://notepad-plus-plus.org/download/) for PC or [TextWrangler](https://itunes.apple.com/us/app/textwrangler/id404010395?mt=12) for Mac.
+To make changes to your cloned repo before sending them to the original online, install a text editing program. As mentioned in class, I recommend either [Notepad++](https://notepad-plus-plus.org/download/){:target="_blank"} for PC or [TextWrangler](https://itunes.apple.com/us/app/textwrangler/id404010395?mt=12){:target="_blank"} for Mac.
 
 To open any single file (including the .html files we're editing for this project), simply right-click for PC, or control-click for Mac, on the file and choose the text editor from the list (at least, Notepad++ adds itself to this list), or choose "Open With" and then pick the text editor.
 
