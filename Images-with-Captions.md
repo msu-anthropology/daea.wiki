@@ -22,4 +22,4 @@ And here is a similar example, *with* a popover:
 </figure>
 ````
 
-To see this code in action, go to this [example code page](https://msu-anthropology.github.io/daea-fs16/wiki/figure-code.html).
+To see this code in action, go to this [example code page](https://msu-anthropology.github.io/daea/wiki/figure-code.html).
