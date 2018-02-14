@@ -6,10 +6,10 @@
 1. Navigate to your own forked repo of the course's project ([username]/daea)
 1. Create a pull request that will bring new content from the main repo, if anything is new
 	* Set the destination to your own master branch
-	* Set the origin to msu-anthropology/indian-country-ss18, master branch
+	* Set the origin to msu-anthropology/daea, master branch
 1. If the system detects anything new, it will allow you to "Create pull request" after giving the request a title, otherwise it will tell you "There isn't anything to compare"
 1. If there was new content, complete the process of creating the pull request, "Merge pull request," and "Confirm merge." If you see a purple circle at the end of the process, everything has been completed successfully. If, at any point, the system tells you there is a conflict, then contact me (Brian Geyer) for help with resolving the conflict.
-1. Once your own forked repo has been updated, open the GitHub application on your desktop. Confirm you are viewing the indian-country-ss18 repo in the application, then click "Fetch origin"
+1. Once your own forked repo has been updated, open the GitHub application on your desktop. Confirm you are viewing the daea repo in the application, then click "Fetch origin"
 1. After fetching, your cloned repo on your own computer is up to date. Now you can work on your project.
 
 ### End your day, or push your work to your forked repo on the cloud:
