@@ -14,7 +14,7 @@
 
 ### End your day, or push your work to your forked repo on the cloud:
 
-1. If you haven't yet committed all your work you've done for the day, do so in the GitHub application on your computer. Confirm you are viewing the indian-country-ss18 repo in the application, and the "Changes" tab. 
+1. If you haven't yet committed all your work you've done for the day, do so in the GitHub application on your computer. Confirm you are viewing the daea repo in the application, and the "Changes" tab. 
 1. You will see a list of changed files on the left, with a couple text fields below. Give your commit a name ("Summary") and then click "Commit to master."
 1. After you've confirmed you have no work to commit (the application will say there are "0 changed files"), click "push origin"
 1. If you would like to view your work, use your browser to navigate to the webpage where your work exists. The URL will follow this format:
